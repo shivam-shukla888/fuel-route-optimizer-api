@@ -1,0 +1,14 @@
+{
+  "info": {
+    "name": "Fuel Route Optimizer API",
+    "_postman_id": "6f983998-d26a-4db0-a8d0-81a122dafb90",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [{"key": "baseUrl", "value": "http://127.0.0.1:8000"}],
+  "item": [
+    {"name": "Health", "request": {"method": "GET", "url": "{{baseUrl}}/health/"}},
+    {"name": "Optimize New York to Washington", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"start\": \"New York, NY\",\n  \"finish\": \"Washington, DC\"\n}"}, "url": "{{baseUrl}}/api/v1/route/"}},
+    {"name": "Validation example", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"start\": \"New York, NY\",\n  \"finish\": \"New York, NY\"\n}"}, "url": "{{baseUrl}}/api/v1/route/"}}
+  ]
+}
+
